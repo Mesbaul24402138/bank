@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navber-container{
+    max-width: 700px;
+    border-radius: 5px;
+    margin: auto;
+    background-color: aqua;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+
+
+}
+.amount-price{
+    font-size: 25px;
+    color: white;
+    font-weight: bold;
+}
+.amount-description{
+    color: rgb(216, 219, 221);
+}
+.out-btn{
+    background-color: chartreuse;
+    padding: 10px;
+    color:white;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+}
+
+/* banner is start */
+.banner{
+    max-width: 700px;
+    margin: auto;
+    background-color: salmon;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding: 20px;
+    border: 2px solid gray;
+}
+.banner-tittle{
+    font-weight: bolder;
+    margin-bottom: 10px;
+}
+.banner-des{
+    font-weight: 17px;
+    color:grey;
+}
+
+/* home content is start */
+
+.home-content{
+    display: grid;
+    background-color: springgreen;
+    padding: 20px;
+    grid-template-columns: repeat(3,1fr);
+    gap: 5px;
+    max-width: 700px;
+    margin: auto;;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+.card{
+    font-size: 20px;
+    font-weight: bold;
+    background-color: white;
+    text-align: center;
+    border: 1px solid gray;
+    padding: 20px;
+    border-radius: 7px;
+    cursor: pointer;
+
+}
+
+/* each content is start */
+
+
+.all-forms{
+     max-width: 700px;
+    margin: auto;
+    border-radius: 5px;
+    padding: 15px;
+    background-color: beige;
+
+}
+.form{
+    margin-top: 10px;
+    
+ 
+}
+
+.input-parent{
+    margin-top: 10px;
+
+}
+.select-option{
+    width: 100%;
+    padding: 16px;
+    background-color: darkgrey;
+    border: none;
+    border-radius: 5px;
+ font-size: 17px;
+}
+
+label{
+    font-size: 17px;
+}
